@@ -41,11 +41,9 @@ flowchart TD
     G --> H["Append to animal_details.txt"]
 ```
 
-### Looking back at the choices
+### Assessment of the choices
 
-<!-- CONFIRM: drafted from the code, not from your own words. Rewrite in your voice before publishing. -->
-
-Only the linked list drives what the user sees. Search walks the list from the start, which is fine for a few hundred records. A `HashMap` keyed by a unique ID would make lookup O(1) and allow two animals to share a name. The queue and stack met the coursework requirement but are not read by any feature, so I would remove them today or give them a real job, such as using the stack for undo.
+Only the linked list drives what the user sees. Search walks the list from the start, which is fine for a few hundred records. A `HashMap` keyed by a unique ID would make lookup O(1) and allow two animals to share a name. The queue and stack met the coursework requirement but are not read by any feature, so they could be removed or given a real job, such as using the stack for undo.
 
 ## Setup
 
